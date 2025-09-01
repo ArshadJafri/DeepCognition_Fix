@@ -1,0 +1,27 @@
+<a href="#" onclick="openPopup()" style="border-radius:33px;background:#ff7e00;color:white;padding:12px 20px;text-decoration:none;font-weight:bold;">
+  Send Us Your Resume
+</a>
+
+<!-- Popup -->
+<div id="resumePopup" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%, -50%);background:white;padding:20px;box-shadow:0 0 15px rgba(0,0,0,0.3);z-index:999;">
+  <h3>Upload Your Resume</h3>
+  <form>
+    <input type="file" style="margin-bottom:10px;"><br>
+    <button type="submit" style="padding:6px 12px;background:#ff7e00;color:white;border:none;">Submit</button>
+  </form>
+  <button onclick="closePopup()" style="margin-top:10px;background:gray;color:white;padding:6px 12px;border:none;">Close</button>
+</div>
+
+<script>
+function openPopup() {
+  document.getElementById('resumePopup').style.display = 'block';
+}
+function closePopup() {
+  document.getElementById('resumePopup').style.display = 'none';
+}
+</script>
+
+
+
+
+
